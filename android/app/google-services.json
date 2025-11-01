@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "669728272874",
+    "project_id": "cribhop-b0a66",
+    "storage_bucket": "cribhop-b0a66.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:669728272874:android:64d3fb945f5ca417450293",
+        "android_client_info": {
+          "package_name": "com.example.crib_hop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEsM-WR_FKQgz78iocDeT1oIrnyR2fZ8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
